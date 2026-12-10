@@ -136,6 +136,7 @@ OptiScaler64\
   OptiScaler.ini
   dlssnr_amd_pass1.dll        the danielblnc runtime, and its dlssnr_on_amd_weights.bin
   libxess_fg.dll, libxell.dll for XeFG
+  OpenFgRuntime.dll, openfg\  for OpenFG, with an nvngx_dlssg.dll here or in OptiScaler\ (its weights)
 ```
 
 Never put a `version.dll` in `OptiScaler64`: the host would load it as the system's. `OptiScaler.ini`
@@ -152,7 +153,8 @@ FGInput=upscaler
 FGOutput=xefg
 ```
 
-The `[FrameGen]` part is only for XeFG. The proxy reads its own keys from the same file, under `[Dx9X86]` for
+The `[FrameGen]` part is only for XeFG. OpenFG takes `FGOutput=openfg`, `OpenFGFinalImage=true` and `OpenFGMultiplier`
+2 to 6 instead, and runs from 1026 pixels wide (`tools\test-x86-openfg.ps1`). The proxy reads its own keys from the same file, under `[Dx9X86]` for
 `d3d9.dll`, `[DxgiX86]` for `dxgi.dll` (`Enabled`, `ForceWindowed`, `SharedMemory`, `Pipelined`) and `[GlX86]` for
 `opengl32.dll` (`Enabled`, `SharedMemory`, `Pipelined`):
 
