@@ -573,6 +573,10 @@ public:
     // goes on too. Recorded into `cmd` before that recording. False, nothing recorded: one model pass only, and
     // `from` must hold a history for the feature.
     bool carry_history(VkCommandBuffer cmd, const Runtime& from, uint64_t feature);
+    // Whether all GPU tickets associated with this runtime have completed.
+    bool recordings_done() const;
+    // Associate a host-side submission with this runtime's active GPU ticket.
+    void touch_submission();
     // A runtime built with RuntimeConfig::plan_only: its lowering, for another runtime's network memory
     // (with_slot_of). Any runtime: its own lowering.
     std::shared_ptr<const RuntimeCore> plan() const;

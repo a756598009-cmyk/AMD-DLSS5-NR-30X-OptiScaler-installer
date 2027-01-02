@@ -52,6 +52,7 @@
 #include "nr_pipeline_binary.hpp"
 #include "nr_renodx.hpp"
 #include "nr_runtime.hpp"
+#include "nr_gpu_completion.hpp"
 
 #include <algorithm>
 #include <atomic>
@@ -2989,6 +2990,10 @@ struct Session
     std::mutex submitMutex;
     // Sticky, and set only with deviceLost (Lose): every other error leaves the session usable.
     std::atomic<bool> failed { false }, deviceLost { false };
+    // Ticket state outlives Session when Runtime resources are retired asynchronously.
+    // stopped is not the same as device removal: Lose() can also be a watchdog/drain timeout.
+    std::shared_ptr<std::atomic<bool>> ticketStopped = std::make_shared<std::atomic<bool>>(false);
+    std::shared_ptr<std::atomic<bool>> ticketRemoved = std::make_shared<std::atomic<bool>>(false);
     // Set before the first build starts and before every submit. Until then no GPU queue has seen anything of this
     // session, so it can always be freed.
     std::atomic<bool> gpuUsed { false };
@@ -3518,6 +3523,7 @@ struct Session
     // logs.
     void Lose(const char* why)
     {
+        ticketStopped->store(true, std::memory_order_release);
         if (deviceLost.exchange(true))
         {
             failed = true;
@@ -3603,6 +3609,44 @@ struct Session
         lastFinished.store(finished, std::memory_order_release);
     }
 
+    nr::gpu::Recording::Wait TicketWait(UINT64 finished)
+    {
+        if (!fromVk.fence || !device)
+            return {};
+        ID3D12Fence* rawFence = fromVk.fence;
+        ID3D12Device* rawDevice = device;
+        rawFence->AddRef();
+        rawDevice->AddRef();
+        std::shared_ptr<ID3D12Fence> fence(rawFence, [](ID3D12Fence* p) { p->Release(); });
+        std::shared_ptr<ID3D12Device> dev(rawDevice, [](ID3D12Device* p) { p->Release(); });
+        const auto stopped = ticketStopped;
+        const auto removed = ticketRemoved;
+        return [fence = std::move(fence), dev = std::move(dev), stopped, removed, finished]() {
+            if (removed->load(std::memory_order_acquire))
+                return nr::gpu::Recording::Completion(false, true);
+            if (FAILED(dev->GetDeviceRemovedReason()))
+            {
+                removed->store(true, std::memory_order_release);
+                return nr::gpu::Recording::Completion(false, true);
+            }
+            // Lose() can signal UINT64_MAX to release game queues even when the GPU is merely stalled.
+            // Such a release is not proof that the Vulkan command buffer completed.
+            if (stopped->load(std::memory_order_acquire))
+                return nr::gpu::Recording::Completion(false, false);
+            const UINT64 value = fence->GetCompletedValue();
+            if (value == UINT64_MAX)
+            {
+                if (FAILED(dev->GetDeviceRemovedReason()))
+                {
+                    removed->store(true, std::memory_order_release);
+                    return nr::gpu::Recording::Completion(false, true);
+                }
+                return nr::gpu::Recording::Completion(false, false);
+            }
+            return nr::gpu::Recording::Completion(value >= finished, false);
+        };
+    }
+
     // A frame's Vulkan submit: c after the frame's produced value in toVk, then its finished value into fromVk; then
     // Submitted. None once the session is lost (Lose), whose release a later signal would undo.
     VkResult Submit(VkCommandBuffer c, UINT64 produced, UINT64 finished, VkFence signal)
@@ -3626,7 +3670,18 @@ struct Session
         gpuUsed.store(true, std::memory_order_relaxed);
         const VkResult r = vkQueueSubmit(vk.queue, 1, &si, signal);
         if (r == VK_SUCCESS)
+        {
             Submitted(produced, finished);
+            if (const auto ticket = nr::gpu::find(c))
+                ticket->submitted_completion(TicketWait(finished));
+        }
+        else
+        {
+            if (r == VK_ERROR_DEVICE_LOST)
+                ticketRemoved->store(true, std::memory_order_release);
+            if (const auto ticket = nr::gpu::find(c))
+                ticket->submitted_completion({}); // submit outcome is not a completion proof
+        }
         return r;
     }
 
@@ -3683,6 +3738,7 @@ struct Session
             const VkResult r = vkGetSemaphoreCounterValue(vk.device, fromVk.semaphore, &reached);
             if (r == VK_ERROR_DEVICE_LOST)
             {
+                ticketRemoved->store(true, std::memory_order_release);
                 Lose("watchdog: the Vulkan device was lost");
                 continue;
             }
@@ -5344,10 +5400,13 @@ struct Session
         slotTimeouts = 0;
         nextSlot = (slot + 1) % kSlots;
         VkCommandBuffer c = commands[slot];
+        nr::gpu::reset(c); // seal the previous recording before this command buffer is reused
         VkCheck(vkResetCommandBuffer(c, 0), "vkResetCommandBuffer");
         VkCommandBufferBeginInfo bi { VK_STRUCTURE_TYPE_COMMAND_BUFFER_BEGIN_INFO };
         bi.flags = VK_COMMAND_BUFFER_USAGE_ONE_TIME_SUBMIT_BIT;
         VkCheck(vkBeginCommandBuffer(c, &bi), "vkBeginCommandBuffer");
+        const auto ticket = nr::gpu::recording(c);
+        nr::gpu::Scope ticketScope(ticket); // covers every Runtime and RenoDX recording on this command buffer
         // Textures in the shared buffers' place (SharedBuffer::CreateTexture): the frame into our buffers first.
         input.Pull(c, colourFootprint);
         motionBuffer.Pull(c, motionFootprint);
@@ -5591,7 +5650,9 @@ struct Session
             nr::logf("[mochizuki] MZ_TEST_DROP_SUBMIT_AT: the Vulkan submit of Enqueue %llu is skipped; the game queue "
                      "waits for it all the same (test hook)",
                      static_cast<unsigned long long>(call));
-            Submitted(sub.produced, sub.finished); // as if the Vulkan side had lost it
+            if (const auto ticket = nr::gpu::find(c))
+                ticket->submitted_completion({}); // deliberately dropped: no GPU completion proof exists
+            Submitted(sub.produced, sub.finished); // host bookkeeping only; not a GPU completion receipt
         }
         else
         {

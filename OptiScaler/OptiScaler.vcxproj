@@ -118,6 +118,7 @@
       <PrecompiledHeader>Use</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
       <AdditionalOptions>/utf-8 /w34996 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\external\vulkan\include;$(ProjectDir)..\external\spdlog\include;$(ProjectDir)..\external\nvngx_dlss_sdk;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -1064,7 +1065,7 @@ copy NUL "$(SolutionDir)x64\Release\a\!! EXTRACT ALL FILES TO GAME FOLDER !!" /Y
     <ClCompile Include="$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\api\internal\ffx_assert.cpp;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\api\internal\ffx_message.cpp;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\api\internal\ffx_object_management.cpp;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\backend\dx12\ffx_backends_dx12.cpp;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\backend\dx12\ffx_dx12.cpp;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\framegeneration\fsr3\internal\ffx_opticalflow.cpp;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\framegeneration\fsr3\internal\ffx_opticalflow_shaderblobs.cpp">
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <PreprocessorDefinitions>NOMINMAX;TIF=OptiFfxTIF;flushBarriers=OptiFfxFlushBarriers;getDX12ResourcePtr=OptiFfxGetDX12ResourcePtr;ffxGetCommandListDX12=OptiFfxGetCommandListDX12;ffxGetDeviceDX12=OptiFfxGetDeviceDX12;ffxGetResourceDX12=OptiFfxGetResourceDX12;ffxAssertReport=OptiFfxAssertReport;ffxAssertSetPrintingCallback=OptiFfxAssertSetPrintingCallback;ffxSafeReleasePipeline=OptiFfxSafeReleasePipeline;ffxSafeReleaseCopyResource=OptiFfxSafeReleaseCopyResource;ffxSafeReleaseResource=OptiFfxSafeReleaseResource;ffxOpticalflowContextCreate=OptiFfxOpticalflowContextCreate;ffxOpticalflowContextDestroy=OptiFfxOpticalflowContextDestroy;ffxOpticalflowContextDispatch=OptiFfxOpticalflowContextDispatch;ffxOpticalflowContextGetGpuMemoryUsage=OptiFfxOpticalflowContextGetGpuMemoryUsage;ffxOpticalflowGetGpuMemoryUsage=OptiFfxOpticalflowGetGpuMemoryUsage;ffxOpticalflowGetSharedResourceDescriptions=OptiFfxOpticalflowGetSharedResourceDescriptions;ffxOpticalflowResourceIsNull=OptiFfxOpticalflowResourceIsNull;opticalflowGetPermutationBlobByIndex=OptiFfxOpticalflowGetPermutationBlobByIndex;opticalflowIsWave64=OptiFfxOpticalflowIsWave64;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\api\include;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\api\internal;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\backend\dx12;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\framegeneration\fsr3\include;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\framegeneration\fsr3\internal;$(ProjectDir)..\external\FidelityFX-SDK\sdk\libs\pix;$(IntDir)ffx-of;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\external\nvngx_dlss_sdk;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\api\include;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\api\internal;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\backend\dx12;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\framegeneration\fsr3\include;$(ProjectDir)..\external\FidelityFX-SDK-v2.3\Kits\FidelityFX\framegeneration\fsr3\internal;$(ProjectDir)..\external\FidelityFX-SDK\sdk\libs\pix;$(IntDir)ffx-of;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
   </ItemGroup>
   <ItemGroup Condition="'$(Platform)'=='x64'">
@@ -1073,11 +1074,11 @@ copy NUL "$(SolutionDir)x64\Release\a\!! EXTRACT ALL FILES TO GAME FOLDER !!" /Y
       <ObjectFileName>$(IntDir)ffx-vk\</ObjectFileName>
       <ForcedIncludeFiles>$(ProjectDir)framegen\openfg\OpenFG_VkFfxNames.h</ForcedIncludeFiles>
       <PreprocessorDefinitions>NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(ProjectDir)framegen\openfg\vkffx;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\api\include;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\api\internal;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\backend\vk;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\framegeneration\fsr3\include;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\framegeneration\fsr3\internal;$(IntDir)ffx-of-vk;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\external\nvngx_dlss_sdk;$(ProjectDir)framegen\openfg\vkffx;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\api\include;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\api\internal;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\backend\vk;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\framegeneration\fsr3\include;$(ProjectDir)..\external\FidelityFX-SDK-v2.4\Kits\FidelityFX\framegeneration\fsr3\internal;$(IntDir)ffx-of-vk;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <ClCompile Include="framegen\openfg\OpenFG_VkGuides.cpp">
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
-      <AdditionalIncludeDirectories>$(IntDir)ffx-of-vk;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\external\nvngx_dlss_sdk;$(IntDir)ffx-of-vk;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

@@ -48,7 +48,7 @@ class OpenSrFeatureDx12 : public IFeature_Dx12
     OpenSrFeatureDx12(unsigned int InHandleId, NVSDK_NGX_Parameter* InParameters);
     ~OpenSrFeatureDx12();
 
-    feature_version Version() override { return { 0, 1, 6 }; } // OSR_RUNTIME_VERSION
+    feature_version Version() override { return { 0, 1, 7 }; } // OSR_RUNTIME_VERSION
     Upscaler GetUpscalerType() const override { return Upscaler::OpenSr; }
     bool IsWithDx12() final { return false; }
     bool UpdateOutputResolution(const NVSDK_NGX_Parameter* InParameters) override;

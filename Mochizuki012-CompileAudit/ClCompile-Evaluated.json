@@ -1,0 +1,1390 @@
+﻿閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.51+25f168cee
+鐢熸垚鍚姩鏃堕棿涓?2026-12-30 1:26:41銆?
+
+鑺傜偣 1 涓婄殑椤圭洰鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?榛樿鐩爣)銆?
+ValidateSolutionConfiguration:
+  姝ｅ湪鐢熸垚瑙ｅ喅鏂规閰嶇疆鈥淒ebug|x64鈥濄€?
+椤圭洰鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?1)姝ｅ湪鑺傜偣 1 涓婄敓鎴愨€淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj鈥?2) (榛樿鐩爣)銆?
+PrepareForBuild:
+  姝ｅ湪鍒涘缓鐩綍鈥?\x64\Debug\鈥濄€?
+  宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+  姝ｅ湪鍒涘缓鐩綍鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\鈥濄€?
+  姝ｅ湪鍒涘缓鐩綍鈥?\x64\Debug\OptiScaler.tlog\鈥濄€?
+InitializeBuildStatus:
+  姝ｅ湪鍒涘缓鈥?\x64\Debug\OptiScaler.tlog\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+  姝ｅ湪瀵光€?\x64\Debug\OptiScaler.tlog\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+ComputeStdModulesCompileInputs:
+  姝ｅ湪璇诲彇涓哄簱 'microsoft/STL'鎻愪緵鏁版嵁鐨勫簱娓呭崟鏂囦欢 'C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\modules\modules.json'銆?
+  姝ｅ湪浠庡簱鈥渕icrosoft/STL鈥濇坊鍔犳ā鍧楁簮鈥淐:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\modules\std.ixx鈥濓紝浠ヤ娇鐢ㄦ椤圭洰鐢熸垚銆?
+  姝ｅ湪浠庡簱鈥渕icrosoft/STL鈥濇坊鍔犳ā鍧楁簮鈥淐:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\modules\std.compat.ixx鈥濓紝浠ヤ娇鐢ㄦ椤圭洰鐢熸垚銆?
+MakeDirsForCl:
+  姝ｅ湪鍒涘缓鐩綍鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\.\x64\Debug\ffx-vk鈥濄€?
+  姝ｅ湪鍒涘缓鐩綍鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\.\x64\Debug\microsoft\STL鈥濄€?
+SetModuleDependencies:
+  姝ｅ湪鍒涘缓鐩綍鈥?\x64\Debug\OptiScaler_MD.tlog\鈥濄€?
+WriteAmdGraphicsSourceIdentity:
+  powershell -NoProfile -ExecutionPolicy Bypass -File "C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\..\tools\write-amd-graphics-source-id.ps1" -ProjectDirectory "C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\." -OutputPath ".\x64\Debug\amd_graphics_source_id.h"
+  AMD graphics source: 0e204ee83bbe+host-src-8e39abfc29270ab5932e683bef84135824ee076a6788c13431ded791cea64847
+GenerateAmdOpticalFlowShaders:
+  powershell -NoProfile -ExecutionPolicy Bypass -File "C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\..\tools\gen_ffx_opticalflow.ps1" -SdkDirectory "C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\..\external\FidelityFX-SDK-v2.3" -OutputDirectory ".\x64\Debug\ffx-of"
+  Generated FidelityFX Optical Flow DXIL headers in C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\x64\Debug\ffx-of
+GenerateAmdOpticalFlowShadersVk:
+  powershell -NoProfile -ExecutionPolicy Bypass -File "C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\..\tools\gen_ffx_opticalflow.ps1" -SdkDirectory "C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\..\external\FidelityFX-SDK-v2.3" -OutputDirectory ".\x64\Debug\ffx-of-vk" -Spirv
+  Generated FidelityFX Optical Flow SPIR-V headers in C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\x64\Debug\ffx-of-vk
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /MP /Od /D _DEBUG /D _DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR /D _WINDOWS /D _USRDLL /D VK_ENABLE_BETA_EXTENSIONS /D _WINDLL /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++latest /permissive- /Yc"pch.h" /Fp".\x64\Debug\OptiScaler.pch" /Fo".\x64\Debug\\" /Fd".\x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:queue /w34996 pch.cpp
+  pch.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\Config.h(599,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€減ch.cpp鈥?
+  
+  C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /MP /Od /D _DEBUG /D _DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR /D _WINDOWS /D _USRDLL /D VK_ENABLE_BETA_EXTENSIONS /D _WINDLL /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++latest /permissive- /Fo".\x64\Debug\\" /Fd".\x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:queue /w34996 dlssnr\amd\RtgiNative.cpp dlssnr\amd\CrashSnap.cpp include\imgui\imgui_impl_dx11.cpp include\imgui\imgui_impl_dx9.cpp include\imgui\imgui_impl_dx12.cpp include\imgui\imgui_impl_opengl3.cpp include\imgui\imgui_impl_uwp.cpp include\imgui\imgui_impl_vulkan.cpp include\imgui\imgui_impl_win32.cpp include\sl.param\parameters.cpp include\imgui\imgui.cpp include\imgui\imgui_draw.cpp include\imgui\imgui_tables.cpp include\imgui\imgui_widgets.cpp include\imgui\misc\freetype\imgui_freetype.cpp
+  RtgiNative.cpp
+  CrashSnap.cpp
+  imgui_impl_dx11.cpp
+  imgui_impl_dx9.cpp
+  imgui_impl_dx12.cpp
+  imgui_impl_opengl3.cpp
+  imgui_impl_uwp.cpp
+  imgui_impl_vulkan.cpp
+  imgui_impl_win32.cpp
+  parameters.cpp
+  imgui.cpp
+  imgui_draw.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  imgui_freetype.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\Config.h(599,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€渋nclude/imgui/imgui_impl_win32.cpp鈥?
+  
+  C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /MP /Od /D _DEBUG /D _DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR /D _WINDOWS /D _USRDLL /D VK_ENABLE_BETA_EXTENSIONS /D _WINDLL /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++latest /permissive- /Fo".\x64\Debug\\" /Fd".\x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FI.\x64\Debug\amd_graphics_source_id.h /FC /errorReport:queue /w34996 dlssnr\amd\AmdPreSr.cpp
+  AmdPreSr.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdLayout.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€渄lssnr/amd/AmdPreSr.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€渄lssnr/amd/AmdPreSr.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\Config.h(599,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€渄lssnr/amd/AmdPreSr.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdPreSr.cpp(637,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdPreSr.cpp(3213,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /MP /Od /D _DEBUG /D _DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR /D _WINDOWS /D _USRDLL /D VK_ENABLE_BETA_EXTENSIONS /D _WINDLL /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++latest /permissive- /Yu"pch.h" /Fp".\x64\Debug\OptiScaler.pch" /Fo".\x64\Debug\\" /Fd".\x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:queue /w34996 dlssnr\amd\AmdBridge.cpp dlssnr\amd\VulkanPresentExperimental.cpp dlssnr\amd\VulkanSeam.cpp dlssnr\amd\GLPresentExperimental.cpp dlssnr\backend\Selector.cpp dlssnr\backend\DanielBackend.cpp dlssnr\backend\LmxxfBackend.cpp framegen\nvngx\Nvngx_Combo.cpp framegen\reprojection\swapchain\reprojectionSwapchain.cpp fsr4\FSR4DriverProvider.cpp fsr4\FSR4DriverProviderVk.cpp gpu_time\GpuTime_Dx11.cpp gpu_time\GpuTime_Dx12.cpp gpu_time\GpuTime_Vk.cpp hooks\Amdxc64_Hooks.cpp framegen\dlssg\DLSSG_Common.cpp framegen\dlssg\DLSSG_Dx12.cpp framegen\dlssg\MfgUnlock.cpp framegen\dlssg\DLSSG_Vk.cpp framegen\ffx\FSRFG_Dx12.cpp framegen\ffx\FSRFG_Vk.cpp framegen\IFGFeature.cpp framegen\IFGFeature_Dx12.cpp framegen\IFGFeature_Vk.cpp framegen\nvngx\Nvngx_FG.cpp fsr4\FSR4DriverProviderDx12.cpp fsr4\FSR4Models.cpp fsr4\FSR4Presets.cpp fsr4\FSR4PipelineLayouts.cpp hooks\D3D12_Hooks.cpp hooks\DxgiFactory_Hooks.cpp hooks\DxgiFactory_WrappedCalls.cpp hooks\Dxgi_Hooks.cpp hooks\FG_Hooks.cpp hooks\Kernel_Hooks.cpp hooks\LibraryLoad_Hooks.cpp hooks\VulkanwDx12_Hooks.cpp shaders\hud_copy\HudCopy_Vk.cpp shaders\fsrd_preprocess\FSRDPreprocessor_Dx12.cpp upscalers\fsr31\FSRDFeature_Dx12.cpp upscalers\opennr_rr\OpenNrRrFeature_Dx12.cpp framegen\openfg\OpenFG_Bridge.cpp framegen\openfg\OpenFG_Pacer.cpp framegen\openfg\OpenFG_StallWatch.cpp framegen\openfg\OpenFG_VkMulti.cpp framegen\openfg\OpenFG_VkNative.cpp framegen\nvngx\Nvngx_OpenFG.cpp upscalers\opensr\OpenSrFeature_Dx12.cpp upscalers\opensr\OpenSrFeature_Vk.cpp upscalers\opennr_rr\OpenNrRrFeature_Vk.cpp upscalers\fsr31\FSR31Feature_Dx12.cpp shaders\reproject\mouseInputs\InputCollection.cpp inputs\FG\Streamline_Inputs_Sl1_Dx12.cpp include\device_info\device_info.cpp inputs\FG\Upscaler_Inputs_Dx11wDx12.cpp low_latency\input\input_common.cpp low_latency\input\input_reflex.cpp low_latency\input\input_reflex_vk.cpp low_latency\input\input_antilag_vk.cpp low_latency\input\input_xell.cpp low_latency\input\input_antilag2.cpp framegen\reprojection\Reprojection_Dx12.cpp framegen\flipmeter\FlipMeterFG_Dx12.cpp framegen\flipmeter\FlipMeterFG_Vk.cpp framegen\flipmeter\FlipMeterSwapChain.cpp shaders\reproject\mouseInputs\RawInputHook.cpp shaders\magnifier\Magnifier_Dx11.cpp menu\input\input_system.cpp menu\input\input_system_cursor.cpp menu\input\input_system_detours.cpp menu\input\input_system_directinput.cpp menu\input\input_system_gameinput.cpp menu\input\input_system_hid.cpp menu\input\input_system_messages.cpp menu\input\input_system_raw.cpp menu\input\input_system_window.cpp menu\input\input_system_windows_hooks.cpp menu\input\input_system_xinput.cpp misc\IdentifyGpu.cpp misc\CrashDumps.cpp inputs\FSR2_Dx11.cpp inputs\FSR2_Vk.cpp inputs\XeSS_Dx11.cpp low_latency\ll_util.cpp nvapi\fakenvapi\log.cpp low_latency\low_latency_tech\ll_antilag2.cpp low_latency\low_latency_tech\ll_antilag_vk.cpp low_latency\low_latency_tech\ll_latencyflex.cpp low_latency\low_latency_tech\ll_latencyflex2.cpp low_latency\low_latency_tech\lfx2_device.cpp low_latency\low_latency_tech\lfx2\lfx2.cpp low_latency\low_latency_tech\lfx2\lfx2_dx12.cpp low_latency\low_latency_tech\lfx2\lfx2_vulkan.cpp low_latency\low_latency_tech\ll_fps_limiter.cpp low_latency\low_latency_tech\ll_reflex.cpp low_latency\low_latency_tech\ll_reflex_vk.cpp low_latency\low_latency_tech\ll_xell.cpp nvapi\fakenvapi\nvapi_calls.cpp framegen\nvngx\Nvngx_FFX.cpp framegen\nvngx\Nvngx_Custom.cpp framegen\nvngx\Nvngx_Nukems.cpp framegen\nvngx\Nvngx_Arturs.cpp NVNGX_Parameter.cpp proxies\Nvngx_DllProxy.cpp OptiTypes.cpp shaders\depth_invert\DI_Dx12.cpp shaders\hudless_compare_compute\HCC_Dx12.cpp shaders\hud_copy\HudCopy_Dx12.cpp shaders\depth_transfer\DT_Vk.cpp shaders\magnifier\Magnifier_Common.cpp shaders\magnifier\Magnifier_Dx12.cpp shaders\menu_blur\MenuBlur_Dx11.cpp shaders\menu_blur\MenuBlur_Dx12.cpp shaders\menu_blur\MenuBlur_Vk.cpp shaders\magnifier\Magnifier_Vk.cpp shaders\output_scaling\OS_Vk.cpp shaders\rcas\RCAS_Common.cpp shaders\rcas\RCAS_Vk.cpp shaders\reproject\Reproject.cpp shaders\reproject\Reproject_Vk.cpp framegen\reprojection\Reprojection_Vk.cpp shaders\reproject\Reproject_Dx12.cpp shaders\Shader_Common.cpp shaders\render_ui\RUI_Dx12.cpp shaders\resource_copy\RC_Dx11.cpp shaders\resource_copy\RC_Dx12.cpp shaders\resource_copy\RC_Vk.cpp shaders\velocity_convert\VC_Vk.cpp shaders\Shader_Dx12.cpp shaders\Shader_Vk.cpp misc\SkipSpoof.cpp misc\FirstLightPTUnlock.cpp misc\GameConfigs.cpp shaders\Shader_Dx11.cpp spoofing\Dxgi_Spoofing.cpp spoofing\User32_Spoofing.cpp spoofing\Vulkan_Spoofing.cpp low_latency\input\input_uell.cpp upscalers\dlss\DLSSFeature_Dx11On12.cpp upscalers\dlss\DLSSFeature_VkOnDx12.cpp upscalers\fsr2_212\FSR2Feature_VkOnDx12_212.cpp upscalers\ffx\FFXFeature_VkOn12.cpp upscalers\fsr31\FSR31Feature.cpp upscalers\IFeature_Vk.cpp upscalers\IFeature_VkwDx12.cpp with_dx12\dx11_with_dx12.cpp with_dx12\with_dx12.cpp with_dx12\dx11_with_dx12_sc.cpp with_dx12\dx9_with_dx12.cpp wrapped\wrapped_factory.cpp inputs\FG\FSR3_Dx12_FG.cpp inputs\FG\Streamline_Inputs.cpp framegen\xefg\XeFG_Dx12.cpp framegen\xefg\XeFG_DynamicMFG.cpp hooks\Streamline_Hooks.cpp hudfix\Hudfix_Dx11.cpp hudfix\Hudfix_Dx12.cpp hudfix\Hudfix_Vk.cpp inputs\FfxApiExe_Dx12.cpp inputs\FG\FfxApi_Dx12_FG.cpp inputs\FG\XeFG_Inputs_Dx12.cpp inputs\FfxApi_Vk.cpp inputs\FG\Upscaler_Inputs_Dx12.cpp inputs\FG\Upscaler_Inputs.cpp inputs\FG\Upscaler_Inputs_Vk.cpp inputs\XeSS_Base.cpp inputs\XeSS_Common.cpp inputs\XeSS_Dbg.cpp inputs\XeSS_Vulkan.cpp misc\FrameLimit.cpp misc\Screenshot.cpp misc\DeferredRelease.cpp nvapi\fakenvapi.cpp nvapi\NvApiHooks.cpp nvapi\NvApiTypes.cpp hooks\Reflex_Hooks.cpp resource_tracking\ResTrack_dx11.cpp resource_tracking\ResTrack_dx12.cpp shaders\hudless_compare\HC_Dx12.cpp shaders\resource_flip\RF_Dx12.cpp shaders\resource_flip\RF_Vk.cpp shaders\camera_motion\CM_Dx12.cpp shaders\depth_scale\DS_Dx12.cpp shaders\depth_transfer\DT_Dx11.cpp upscalers\dlssd\DLSSDFeature.cpp upscalers\dlssd\DLSSDFeature_Dx11.cpp upscalers\dlssd\DLSSDFeature_Dx12.cpp upscalers\nvngx\Nvngx_RR.cpp proxies\Nvngx_RRDllProxy.cpp upscalers\dlssd\DLSSDFeature_Vk.cpp upscalers\dlss\DLSSFeature.cpp upscalers\dlss\DLSSFeature_Dx11.cpp upscalers\dlss\DLSSFeature_Dx12.cpp upscalers\dlss\DLSSFeature_Vk.cpp upscalers\FeatureProvider_Dx11.cpp upscalers\FeatureProvider_Dx12.cpp upscalers\FeatureProvider_Vk.cpp upscalers\fsr2_212\FSR2Feature_212.cpp upscalers\fsr2_212\FSR2Feature_Dx11On12_212.cpp upscalers\fsr2_212\FSR2Feature_Dx12_212.cpp upscalers\fsr2_212\FSR2Feature_Vk_212.cpp upscalers\ffx\FFXFeature.cpp upscalers\fsr31\FSR31Feature_Dx11.cpp upscalers\ffx\FFXFeature_Dx11On12.cpp upscalers\ffx\FFXFeature_Dx12.cpp upscalers\ffx\FFXFeature_Vk.cpp upscalers\IFeature_Dx11.cpp upscalers\IFeature_Dx11wDx12.cpp Config.cpp upscalers\fsr2\FSR2Feature.cpp upscalers\fsr2\FSR2Feature_Dx11.cpp upscalers\fsr2\FSR2Feature_Dx11On12.cpp upscalers\fsr2\FSR2Feature_Dx12.cpp upscalers\fsr2\FSR2Feature_Vk.cpp upscalers\IFeature.cpp upscalers\IFeature_Dx12.cpp inputs\FfxApi_Dx12.cpp inputs\FSR2_Dx12.cpp inputs\FSR3_Dx12.cpp hooks\D3D11_Hooks.cpp hooks\Vulkan_Hooks.cpp hooks\GL_Hooks.cpp menu\menu_common.cpp menu\HwMonitor.cpp plugins\PluginApi.cpp menu\menu_dx_base.cpp menu\menu_dx11.cpp menu\menu_dx12.cpp menu\menu_overlay_base.cpp menu\menu_overlay_dx.cpp menu\menu_overlay_vk.cpp menu\menu_overlay_dx9.cpp proxies\D3D9_Proxy.cpp menu\menu_overlay_gl.cpp wrapped\wrapped_swapchain.cpp Logger.cpp inputs\NVNGX.cpp inputs\NVNGX_DLSS_Dx11.cpp shaders\dlssnr\DlssNr_Dx12.cpp shaders\dlssnr\DlssNr_Vk.cpp dlssnr\DlssNrFeature_Vk.cpp dlssnr\DlssNr_ExposureScan.cpp dlssnr\DlssNr_Proxy.cpp dlssnr\DlssNr_Menu.cpp inputs\NVNGX_DLSS_Dx12.cpp BuildInfo.cpp dllmain.cpp inputs\NVNGX_DLSS_Vk.cpp upscalers\xess\XeSSFeature.cpp upscalers\xess\XeSSFeature_Dx11.cpp upscalers\xess\XeSSFeature_Dx11on12.cpp upscalers\xess\XeSSFeature_Dx12.cpp scanner\rtti.cpp scanner\scanner.cpp shaders\bias\Bias_Dx11.cpp shaders\auto_exposure\AE_Dx12.cpp shaders\bias\Bias_Dx12.cpp shaders\color_clamp\CC_Dx12.cpp shaders\color_clamp\CC_Vk.cpp shaders\format_transfer\FT_Dx12.cpp shaders\output_scaling\OS_Dx11.cpp shaders\output_scaling\OS_Dx12.cpp shaders\rcas\RCAS_Dx11.cpp shaders\rcas\RCAS_Dx12.cpp upscalers\xess\XeSSFeature_Vk.cpp Util.cpp version_check.cpp inputs\XeSS_Debug.cpp inputs\XeSS_Dx12.cpp inputs\XeSS_UE_Dx12.cpp
+  AmdBridge.cpp
+  VulkanPresentExperimental.cpp
+  VulkanSeam.cpp
+  GLPresentExperimental.cpp
+  Selector.cpp
+  DanielBackend.cpp
+  LmxxfBackend.cpp
+  Nvngx_Combo.cpp
+  reprojectionSwapchain.cpp
+  FSR4DriverProvider.cpp
+  FSR4DriverProviderVk.cpp
+  GpuTime_Dx11.cpp
+  GpuTime_Dx12.cpp
+  GpuTime_Vk.cpp
+  Amdxc64_Hooks.cpp
+  DLSSG_Common.cpp
+  DLSSG_Dx12.cpp
+  MfgUnlock.cpp
+  DLSSG_Vk.cpp
+  FSRFG_Dx12.cpp
+  FSRFG_Vk.cpp
+  IFGFeature.cpp
+  IFGFeature_Dx12.cpp
+  IFGFeature_Vk.cpp
+  Nvngx_FG.cpp
+  FSR4DriverProviderDx12.cpp
+  FSR4Models.cpp
+  FSR4Presets.cpp
+  FSR4PipelineLayouts.cpp
+  D3D12_Hooks.cpp
+  DxgiFactory_Hooks.cpp
+  DxgiFactory_WrappedCalls.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/AmdBridge.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/backend/LmxxfBackend.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/GLPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/AmdBridge.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/GLPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/GLPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanSeam.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/backend/Selector.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/backend/Selector.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/AmdBridge.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/backend/LmxxfBackend.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/GLPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanSeam.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanSeam.cpp鈥?
+  
+  Dxgi_Hooks.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/backend/LmxxfBackend.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/backend/Selector.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanSeam.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdLayout.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/AmdBridge.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/GLPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?hooks/D3D12_Hooks.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?hooks/D3D12_Hooks.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/backend/LmxxfBackend.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?hooks/D3D12_Hooks.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/GLPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?hooks/D3D12_Hooks.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanPresentExperimental.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/backend/LmxxfBackend.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/backend/LmxxfBackend.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/AmdBridge.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/AmdBridge.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/AmdBridge.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?framegen/dlssg/DLSSG_Common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?framegen/dlssg/DLSSG_Dx12.cpp鈥?
+  
+  FG_Hooks.cpp
+  Kernel_Hooks.cpp
+  LibraryLoad_Hooks.cpp
+  VulkanwDx12_Hooks.cpp
+  HudCopy_Vk.cpp
+  FSRDPreprocessor_Dx12.cpp
+  FSRDFeature_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\VulkanPresentExperimental.cpp(313,26): warning C4244: 鈥?鈥? 浠庘€渦int64_t鈥濊浆鎹㈠埌鈥渦int32_t鈥濓紝鍙兘涓㈠け鏁版嵁 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  OpenNrRrFeature_Dx12.cpp
+  (缂栬瘧婧愭枃浠垛€?dlssnr/amd/VulkanPresentExperimental.cpp鈥?
+  
+  OpenFG_Bridge.cpp
+  OpenFG_Pacer.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?framegen/openfg/OpenFG_Bridge.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  OpenFG_StallWatch.cpp
+  (缂栬瘧婧愭枃浠垛€?framegen/openfg/OpenFG_Bridge.cpp鈥?
+  
+  OpenFG_VkMulti.cpp
+  OpenFG_VkNative.cpp
+  Nvngx_OpenFG.cpp
+  OpenSrFeature_Dx12.cpp
+  OpenSrFeature_Vk.cpp
+  OpenNrRrFeature_Vk.cpp
+  FSR31Feature_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSR31Feature_Dx12.cpp鈥?
+  
+  InputCollection.cpp
+  Streamline_Inputs_Sl1_Dx12.cpp
+  device_info.cpp
+  Upscaler_Inputs_Dx11wDx12.cpp
+  input_common.cpp
+  input_reflex.cpp
+  input_reflex_vk.cpp
+  input_antilag_vk.cpp
+  input_xell.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/opennr_rr/OpenNrRrFeature_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/opennr_rr/OpenNrRrFeature_Dx12.cpp鈥?
+  
+  input_antilag2.cpp
+  Reprojection_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/opennr_rr/OpenNrRrFeature_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/opennr_rr/OpenNrRrFeature_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/opennr_rr/OpenNrRrFeature_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/opennr_rr/OpenNrRrFeature_Dx12.cpp鈥?
+  
+  FlipMeterFG_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/opensr/OpenSrFeature_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/opensr/OpenSrFeature_Dx12.cpp鈥?
+  
+  FlipMeterFG_Vk.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/opensr/OpenSrFeature_Dx12.cpp鈥?
+  
+  FlipMeterSwapChain.cpp
+  RawInputHook.cpp
+  Magnifier_Dx11.cpp
+  input_system.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSRDFeature_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(130,9):
+      鍙傝鈥淚Feature_Dx12::Api鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSRDFeature_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(131,27):
+      鍙傝鈥淚Feature_Dx12::ReadUpscalerTime鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSRDFeature_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(132,10):
+      鍙傝鈥淚Feature_Dx12::ReadDetailedGpuTimes鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSRDFeature_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(130,9):
+      鍙傝鈥淚Feature_Dx12::Api鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSRDFeature_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(131,27):
+      鍙傝鈥淚Feature_Dx12::ReadUpscalerTime鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSRDFeature_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(132,10):
+      鍙傝鈥淚Feature_Dx12::ReadDetailedGpuTimes鈥濈殑澹版槑
+  
+  input_system_cursor.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\include\device_info\device_info.cpp(1402,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?include/device_info/device_info.cpp鈥?
+  
+  input_system_detours.cpp
+  input_system_directinput.cpp
+  input_system_gameinput.cpp
+  input_system_hid.cpp
+  input_system_messages.cpp
+  input_system_raw.cpp
+  input_system_window.cpp
+  input_system_windows_hooks.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSR31Feature_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(130,9):
+      鍙傝鈥淚Feature_Dx12::Api鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSR31Feature_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(131,27):
+      鍙傝鈥淚Feature_Dx12::ReadUpscalerTime鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  input_system_xinput.cpp
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSR31Feature_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(132,10):
+      鍙傝鈥淚Feature_Dx12::ReadDetailedGpuTimes鈥濈殑澹版槑
+  
+  IdentifyGpu.cpp
+  CrashDumps.cpp
+  FSR2_Dx11.cpp
+  FSR2_Vk.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?low_latency/input/input_common.cpp鈥?
+  
+  XeSS_Dx11.cpp
+  ll_util.cpp
+  log.cpp
+  ll_antilag2.cpp
+  ll_antilag_vk.cpp
+  ll_latencyflex.cpp
+  ll_latencyflex2.cpp
+  lfx2_device.cpp
+  lfx2.cpp
+  lfx2_dx12.cpp
+  lfx2_vulkan.cpp
+  ll_fps_limiter.cpp
+  ll_reflex.cpp
+  ll_reflex_vk.cpp
+  ll_xell.cpp
+  nvapi_calls.cpp
+  Nvngx_FFX.cpp
+  Nvngx_Custom.cpp
+  Nvngx_Nukems.cpp
+  Nvngx_Arturs.cpp
+  NVNGX_Parameter.cpp
+  Nvngx_DllProxy.cpp
+  OptiTypes.cpp
+  DI_Dx12.cpp
+  HCC_Dx12.cpp
+  HudCopy_Dx12.cpp
+  DT_Vk.cpp
+  Magnifier_Common.cpp
+  Magnifier_Dx12.cpp
+  MenuBlur_Dx11.cpp
+  MenuBlur_Dx12.cpp
+  MenuBlur_Vk.cpp
+  Magnifier_Vk.cpp
+  OS_Vk.cpp
+  RCAS_Common.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\shaders\output_scaling\OS_Common.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?shaders/output_scaling/OS_Vk.cpp鈥?
+  
+  RCAS_Vk.cpp
+  Reproject.cpp
+  Reproject_Vk.cpp
+  Reprojection_Vk.cpp
+  Reproject_Dx12.cpp
+  Shader_Common.cpp
+  RUI_Dx12.cpp
+  RC_Dx11.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  RC_Dx12.cpp
+  (缂栬瘧婧愭枃浠垛€?NVNGX_Parameter.cpp鈥?
+  
+  RC_Vk.cpp
+  VC_Vk.cpp
+  Shader_Dx12.cpp
+  Shader_Vk.cpp
+  SkipSpoof.cpp
+  FirstLightPTUnlock.cpp
+  GameConfigs.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\misc\GameConfigs.cpp(767,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?misc/GameConfigs.cpp鈥?
+  
+  Shader_Dx11.cpp
+  Dxgi_Spoofing.cpp
+  User32_Spoofing.cpp
+  Vulkan_Spoofing.cpp
+  input_uell.cpp
+  DLSSFeature_Dx11On12.cpp
+  DLSSFeature_VkOnDx12.cpp
+  FSR2Feature_VkOnDx12_212.cpp
+  FFXFeature_VkOn12.cpp
+  FSR31Feature.cpp
+  IFeature_Vk.cpp
+  IFeature_VkwDx12.cpp
+  dx11_with_dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/IFeature_VkwDx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/IFeature_VkwDx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/IFeature_VkwDx12.cpp鈥?
+  
+  with_dx12.cpp
+  dx11_with_dx12_sc.cpp
+  dx9_with_dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/IFeature_VkwDx12.cpp鈥?
+  
+  wrapped_factory.cpp
+  FSR3_Dx12_FG.cpp
+  Streamline_Inputs.cpp
+  XeFG_Dx12.cpp
+  XeFG_DynamicMFG.cpp
+  Streamline_Hooks.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx9_with_dx12.cpp鈥?
+  
+  Hudfix_Dx11.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx9_with_dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx9_with_dx12.cpp鈥?
+  
+  Hudfix_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx9_with_dx12.cpp鈥?
+  
+  Hudfix_Vk.cpp
+  FfxApiExe_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx11_with_dx12_sc.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx11_with_dx12_sc.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx11_with_dx12_sc.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx11_with_dx12_sc.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx9_with_dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx9_with_dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx11_with_dx12_sc.cpp鈥?
+  
+  FfxApi_Dx12_FG.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?with_dx12/dx11_with_dx12_sc.cpp鈥?
+  
+  XeFG_Inputs_Dx12.cpp
+  FfxApi_Vk.cpp
+  Upscaler_Inputs_Dx12.cpp
+  Upscaler_Inputs.cpp
+  Upscaler_Inputs_Vk.cpp
+  XeSS_Base.cpp
+  XeSS_Common.cpp
+  XeSS_Dbg.cpp
+  XeSS_Vulkan.cpp
+  FrameLimit.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?hooks/Streamline_Hooks.cpp鈥?
+  
+  Screenshot.cpp
+  DeferredRelease.cpp
+  fakenvapi.cpp
+  NvApiHooks.cpp
+  NvApiTypes.cpp
+  Reflex_Hooks.cpp
+  ResTrack_dx11.cpp
+  ResTrack_dx12.cpp
+  HC_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?inputs/FG/Upscaler_Inputs_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  RF_Dx12.cpp
+  (缂栬瘧婧愭枃浠垛€?inputs/FG/Upscaler_Inputs_Dx12.cpp鈥?
+  
+  RF_Vk.cpp
+  CM_Dx12.cpp
+  DS_Dx12.cpp
+  DT_Dx11.cpp
+  DLSSDFeature.cpp
+  DLSSDFeature_Dx11.cpp
+  DLSSDFeature_Dx12.cpp
+  Nvngx_RR.cpp
+  Nvngx_RRDllProxy.cpp
+  DLSSDFeature_Vk.cpp
+  DLSSFeature.cpp
+  DLSSFeature_Dx11.cpp
+  DLSSFeature_Dx12.cpp
+  DLSSFeature_Vk.cpp
+  FeatureProvider_Dx11.cpp
+  FeatureProvider_Dx12.cpp
+  FeatureProvider_Vk.cpp
+  FSR2Feature_212.cpp
+  FSR2Feature_Dx11On12_212.cpp
+  FSR2Feature_Dx12_212.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr2_212/FSR2Feature_Dx12_212.cpp鈥?
+  
+  FSR2Feature_Vk_212.cpp
+  FFXFeature.cpp
+  FSR31Feature_Dx11.cpp
+  FFXFeature_Dx11On12.cpp
+  FFXFeature_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/ffx/FFXFeature_Dx12.cpp鈥?
+  
+  FFXFeature_Vk.cpp
+  IFeature_Dx11.cpp
+  IFeature_Dx11wDx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/IFeature_Dx11wDx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/IFeature_Dx11wDx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/IFeature_Dx11wDx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/IFeature_Dx11wDx12.cpp鈥?
+  
+  Config.cpp
+  FSR2Feature.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?Config.cpp鈥?
+  
+  FSR2Feature_Dx11.cpp
+  FSR2Feature_Dx11On12.cpp
+  FSR2Feature_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr2/FSR2Feature_Dx12.cpp鈥?
+  
+  FSR2Feature_Vk.cpp
+  IFeature.cpp
+  IFeature_Dx12.cpp
+  FfxApi_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature.cpp(470,57): warning C4018: 鈥?鈥? 鏈夌鍙?鏃犵鍙蜂笉鍖归厤 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/IFeature.cpp鈥?
+  
+  FSR2_Dx12.cpp
+  FSR3_Dx12.cpp
+  D3D11_Hooks.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\include\fsr31\dx11\ffx_dx11.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/fsr31/FSR31Feature_Dx11.cpp鈥?
+  
+  Vulkan_Hooks.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\include\fsr31\dx11\ffx_dx11.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Dx11.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(130,9):
+      鍙傝鈥淚Feature_Dx12::Api鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(131,27):
+      鍙傝鈥淚Feature_Dx12::ReadUpscalerTime鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(132,10):
+      鍙傝鈥淚Feature_Dx12::ReadDetailedGpuTimes鈥濈殑澹版槑
+  
+  GL_Hooks.cpp
+  menu_common.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(130,9):
+      鍙傝鈥淚Feature_Dx12::Api鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(131,27):
+      鍙傝鈥淚Feature_Dx12::ReadUpscalerTime鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Dx12.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature_Dx12.h(132,10):
+      鍙傝鈥淚Feature_Dx12::ReadDetailedGpuTimes鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Dx11.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+  HwMonitor.cpp
+  PluginApi.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/FeatureProvider_Vk.cpp鈥?
+  
+  menu_dx_base.cpp
+  menu_dx11.cpp
+  menu_dx12.cpp
+  menu_overlay_base.cpp
+  menu_overlay_dx.cpp
+  menu_overlay_vk.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_overlay_dx.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_overlay_dx.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+  menu_overlay_dx9.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_overlay_dx.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_overlay_dx.cpp鈥?
+  
+  D3D9_Proxy.cpp
+  menu_overlay_gl.cpp
+  wrapped_swapchain.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+  Logger.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_overlay_dx.cpp鈥?
+  
+  NVNGX.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_overlay_dx.cpp鈥?
+  
+  NVNGX_DLSS_Dx11.cpp
+  DlssNr_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?shaders/dlssnr/DlssNr_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?wrapped/wrapped_swapchain.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  DlssNr_Vk.cpp
+  (缂栬瘧婧愭枃浠垛€?wrapped/wrapped_swapchain.cpp鈥?
+  
+  DlssNrFeature_Vk.cpp
+  DlssNr_ExposureScan.cpp
+  DlssNr_Proxy.cpp
+  DlssNr_Menu.cpp
+  NVNGX_DLSS_Dx12.cpp
+  BuildInfo.cpp
+  dllmain.cpp
+  NVNGX_DLSS_Vk.cpp
+  XeSSFeature.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?wrapped/wrapped_swapchain.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/DlssNr_Menu.cpp鈥?
+  
+  XeSSFeature_Dx11.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/DlssNr_Menu.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/DlssNr_Menu.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?wrapped/wrapped_swapchain.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?inputs/NVNGX_DLSS_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/DlssNr_Menu.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?wrapped/wrapped_swapchain.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?wrapped/wrapped_swapchain.cpp鈥?
+  
+  XeSSFeature_Dx11on12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dllmain.cpp(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/DlssNr_Menu.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\GraphicsRestore.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?shaders/dlssnr/DlssNr_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/DlssNr_Menu.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?inputs/NVNGX_DLSS_Vk.cpp鈥?
+  
+  XeSSFeature_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?upscalers/xess/XeSSFeature_Dx12.cpp鈥?
+  
+  rtti.cpp
+  scanner.cpp
+  Bias_Dx11.cpp
+  AE_Dx12.cpp
+  Bias_Dx12.cpp
+  CC_Dx12.cpp
+  CC_Vk.cpp
+  FT_Dx12.cpp
+  OS_Dx11.cpp
+  OS_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdLayout.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/DlssNr_Menu.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\shaders\output_scaling\OS_Common.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?shaders/output_scaling/OS_Dx11.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\shaders\output_scaling\OS_Common.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?shaders/output_scaling/OS_Dx12.cpp鈥?
+  
+  RCAS_Dx11.cpp
+  RCAS_Dx12.cpp
+  XeSSFeature_Vk.cpp
+  Util.cpp
+  version_check.cpp
+  XeSS_Debug.cpp
+  XeSS_Dx12.cpp
+  XeSS_UE_Dx12.cpp
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?hooks/Vulkan_Hooks.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?inputs/NVNGX_DLSS_Dx11.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\DlssNr_Menu.cpp(1520,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dlssnr/DlssNr_Menu.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\inputs\NVNGX_DLSS_Dx12.cpp(761,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?inputs/NVNGX_DLSS_Dx12.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(2374,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7827,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7953,42): error C2001: 甯搁噺涓湁鎹㈣绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7954,34): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渋sAnr鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7955,111): error C2059: 璇硶閿欒:鈥?鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7961,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7962,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7962,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7966,5): error C2059: 璇硶閿欒:鈥渆lse鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7967,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7967,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,5): error C2466: 涓嶈兘鍒嗛厤甯搁噺澶у皬涓?0 鐨勬暟缁?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,35): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,36): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,36): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7974,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7975,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7975,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7979,5): error C2059: 璇硶閿欒:鈥渆lse鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7980,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7980,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,37): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,38): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,38): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,37): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,38): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,5): error C2369: 鈥渘vngxOptions鈥? 閲嶅畾涔夛紱涓嶅悓鐨勪笅鏍?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,5):
+      鍙傝鈥渘vngxOptions鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,38): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7993,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7994,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7994,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8004,5): error C2059: 璇硶閿欒:鈥渆lse鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,36): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,37): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,5): error C2369: 鈥渘vngxOptions鈥? 閲嶅畾涔夛紱涓嶅悓鐨勪笅鏍?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,5):
+      鍙傝鈥渘vngxOptions鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,37): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,36): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,37): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,5): error C2369: 鈥渘vngxOptions鈥? 閲嶅畾涔夛紱涓嶅悓鐨勪笅鏍?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,5):
+      鍙傝鈥渘vngxOptions鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,37): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,37): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,38): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,5): error C2369: 鈥渘vngxOptions鈥? 閲嶅畾涔夛紱涓嶅悓鐨勪笅鏍?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,5):
+      鍙傝鈥渘vngxOptions鈥濈殑澹版槑
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,38): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8019,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8025,16): error C2065: 鈥渃onfig鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8026,25): error C2065: 鈥渟tate鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8023,31): error C3481: 鈥渃onfig鈥? 鏈壘鍒?lambda 鎹曡幏鍙橀噺 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8023,40): error C3481: 鈥渟tate鈥? 鏈壘鍒?lambda 鎹曡幏鍙橀噺 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8031,24): error C2065: 鈥渃onfig鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8034,45): error C2065: 鈥渇gNvngxCustomIndex鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8035,67): error C2065: 鈥渃ustomFgs鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8035,98): error C2065: 鈥渃ustomFgs鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8043,36): error C2065: 鈥渇gNvngxCustomIndex鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8045,13): error C2065: 鈥渟tate鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8045,35): error C2065: 鈥渃ustomFgs鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8045,67): error C2065: 鈥渇gNvngxCustomIndex鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8046,13): error C2065: 鈥渃onfig鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8050,13): error C2065: 鈥渟tate鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8051,13): error C2065: 鈥渃onfig鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8033,13): error C3536: 鈥渃urrent鈥? 鍒濆鍖栦箣鍓嶆棤娉曚娇鐢?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8033,44): error C2440: 鈥滅被鍨嬪己鍒惰浆鎹⑩€? 鏃犳硶浠庘€淔GNvngxReplacement鈥濊浆鎹负鈥渦nsigned int鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8033,44):
+      姝よ浆鎹㈤渶瑕佹樉寮忓己鍒惰浆鎹?static_cast銆丆 鏍峰紡寮哄埗杞崲鎴栧甫鍦嗘嫭鍙峰嚱鏁版牱寮忓己鍒惰浆鎹?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8038,9): error C3861: 鈥淧opulateCombo鈥? 鎵句笉鍒版爣璇嗙 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8045,85): error C7733: 鍐呯疆涓嬫爣杩愮畻绗﹂渶瑕佸崟涓〃杈惧紡 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8055,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8056,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8056,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8774,1): error C2059: 璇硶閿欒:鈥渳鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8774,1): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渳鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8780,1): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8780,1): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dllmain.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\hooks\Advapi32_Hooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?dllmain.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(14951,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,10): error C3688: 鏂囨湰鍚庣紑鈥渉ttps鈥濇棤鏁堬紱鏈壘鍒版枃鏂囨湰杩愮畻绗︽垨鏂囨湰杩愮畻绗︽ā鏉库€渙perator """"https鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,25): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€?鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,5): error C2064: 椤逛笉浼氳绠椾负鎺ュ彈 1 涓弬鏁扮殑鍑芥暟 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,5):
+      绫讳笉浼氬皢鈥渙perator()鈥濇垨鐢ㄦ埛瀹氫箟鐨勮浆鎹㈣繍绠楃瀹氫箟鍒版寚鍚戝嚱鏁扮殑鎸囬拡鎴栨寚鍚戝嚱鏁扮殑寮曠敤(瀹冧滑鎺ュ彈閫傚綋鏁伴噺鐨勫弬鏁?
+      C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,5):
+      灏濊瘯鍖归厤鍙傛暟鍒楄〃鈥?)鈥濇椂
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,25): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€?鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,25): error C2059: 璇硶閿欒:鈥?鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15319,96): error C2001: 甯搁噺涓湁鎹㈣绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15320,1): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渳鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15320,1): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渳鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  (缂栬瘧婧愭枃浠垛€?menu/menu_common.cpp鈥?
+  
+宸插畬鎴愮敓鎴愰」鐩€淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+椤圭洰鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?1)姝ｅ湪鑺傜偣 1 涓婄敓鎴愨€淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\forwarder\dlssnr_forwarder.vcxproj鈥?3) (榛樿鐩爣)銆?
+PrepareForBuild:
+  姝ｅ湪鍒涘缓鐩綍鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\鈥濄€?
+  宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+  姝ｅ湪鍒涘缓鐩綍鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\a\鈥濄€?
+  姝ｅ湪鍒涘缓鐩綍鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\dlssnr_forwarder.tlog\鈥濄€?
+InitializeBuildStatus:
+  姝ｅ湪鍒涘缓鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\dlssnr_forwarder.tlog\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+  姝ｅ湪瀵光€淐:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\dlssnr_forwarder.tlog\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _WINDLL /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\\" /Fd"C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:queue dlssnr_forwarder.cpp
+  dlssnr_forwarder.cpp
+Link:
+  C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\a\nvngx.dll_dlssnr.dll" /INCREMENTAL /ILK:"C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\nvngx.dll_dlssnr.ilk" /NOLOGO d3d12.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG:FULL /PDB:"C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\a\nvngx.dll_dlssnr.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\a\nvngx.dll_dlssnr.lib" /MACHINE:X64 /DLL "C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\dlssnr_forwarder.obj"
+    姝ｅ湪鍒涘缓搴?C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\a\nvngx.dll_dlssnr.lib 鍜屽璞?C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\a\nvngx.dll_dlssnr.exp
+  dlssnr_forwarder.vcxproj -> C:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\a\nvngx.dll_dlssnr.dll
+FinalizeBuildStatus:
+  姝ｅ湪鍒犻櫎鏂囦欢鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\dlssnr_forwarder.tlog\unsuccessfulbuild鈥濄€?
+  姝ｅ湪瀵光€淐:\OpenNR-OptiScaler-1.0.0-opennr\x64\Debug\dlssnr_forwarder\dlssnr_forwarder.tlog\dlssnr_forwarder.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+宸插畬鎴愮敓鎴愰」鐩€淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\forwarder\dlssnr_forwarder.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+椤圭洰鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?1)姝ｅ湪鑺傜偣 1 涓婄敓鎴愨€淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\person\worker\person_worker.vcxproj鈥?4) (榛樿鐩爣)銆?
+C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(463,5): error MSB8020: 鏃犳硶鎵惧埌 v145 鐨勭敓鎴愬伐鍏?骞冲彴宸ュ叿闆?=鈥渧145鈥?銆傝嫢瑕佷娇鐢?v145 鐢熸垚宸ュ叿杩涜鐢熸垚锛岃瀹夎 v145 鐢熸垚宸ュ叿銆傛垨鑰咃紝鍙互鍗囩骇鍒板綋鍓?Visual Studio 宸ュ叿锛屾柟寮忔槸閫氳繃閫夋嫨鈥滈」鐩€濊彍鍗曟垨鍙抽敭鍗曞嚮璇ヨВ鍐虫柟妗堬紝鐒跺悗閫夋嫨鈥滈噸瀹氳В鍐虫柟妗堢洰鏍団€濄€?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\person\worker\person_worker.vcxproj]
+宸插畬鎴愮敓鎴愰」鐩€淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\person\worker\person_worker.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+宸插畬鎴愮敓鎴愰」鐩€淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+
+鐢熸垚澶辫触銆?
+
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?榛樿鐩爣) (1) ->
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj鈥?榛樿鐩爣) (2) ->
+(ClCompile 鐩爣) -> 
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\Config.h(599,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+
+
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?榛樿鐩爣) (1) ->
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj鈥?榛樿鐩爣) (2) ->
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\Config.h(599,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+
+
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?榛樿鐩爣) (1) ->
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj鈥?榛樿鐩爣) (2) ->
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdLayout.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\Config.h(599,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdPreSr.cpp(637,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdPreSr.cpp(3213,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+
+
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?榛樿鐩爣) (1) ->
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj鈥?榛樿鐩爣) (2) ->
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdLayout.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\VulkanPresentExperimental.cpp(313,26): warning C4244: 鈥?鈥? 浠庘€渦int64_t鈥濊浆鎹㈠埌鈥渦int32_t鈥濓紝鍙兘涓㈠け鏁版嵁 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\include\device_info\device_info.cpp(1402,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\shaders\output_scaling\OS_Common.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\misc\GameConfigs.cpp(767,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\IFeature.cpp(470,57): warning C4018: 鈥?鈥? 鏈夌鍙?鏃犵鍙蜂笉鍖归厤 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\include\fsr31\dx11\ffx_dx11.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\include\fsr31\dx11\ffx_dx11.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSR31Feature_Dx12.h(12,7): warning C4250: 鈥淔SR31FeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::Api鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadUpscalerTime鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\upscalers\fsr31\FSRDFeature_Dx12.h(12,7): warning C4250: 鈥淔SRDFeatureDx12鈥? 閫氳繃鍩熸帶鍒剁户鎵库€淚Feature_Dx12::IFeature_Dx12::ReadDetailedGpuTimes鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfBackend.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\LogicalList.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\ResourceStateBook.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dllmain.cpp(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\submission\SubmissionHooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\GraphicsRestore.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\backend\LmxxfStagingProbe.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdLayout.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\shaders\output_scaling\OS_Common.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\shaders\output_scaling\OS_Common.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\DlssNr_Menu.cpp(1520,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\inputs\NVNGX_DLSS_Dx12.cpp(761,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(2374,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7827,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\amd\AmdBridge.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\hooks\Advapi32_Hooks.h(1,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(14951,1): warning C4819: 璇ユ枃浠跺寘鍚笉鑳藉湪褰撳墠浠ｇ爜椤?936)涓〃绀虹殑瀛楃銆傝灏嗚鏂囦欢淇濆瓨涓?Unicode 鏍煎紡浠ラ槻姝㈡暟鎹涪澶?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+
+
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?榛樿鐩爣) (1) ->
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj鈥?榛樿鐩爣) (2) ->
+(ClCompile 鐩爣) -> 
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7953,42): error C2001: 甯搁噺涓湁鎹㈣绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7954,34): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渋sAnr鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7955,111): error C2059: 璇硶閿欒:鈥?鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7961,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7962,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7962,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7966,5): error C2059: 璇硶閿欒:鈥渆lse鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7967,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7967,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,5): error C2466: 涓嶈兘鍒嗛厤甯搁噺澶у皬涓?0 鐨勬暟缁?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,35): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,36): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7972,36): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7974,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7975,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7975,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7979,5): error C2059: 璇硶閿欒:鈥渆lse鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7980,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7980,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,37): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,38): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7986,38): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,37): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,38): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,5): error C2369: 鈥渘vngxOptions鈥? 閲嶅畾涔夛紱涓嶅悓鐨勪笅鏍?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7990,38): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7993,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7994,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(7994,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8004,5): error C2059: 璇硶閿欒:鈥渆lse鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,36): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,37): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,5): error C2369: 鈥渘vngxOptions鈥? 閲嶅畾涔夛紱涓嶅悓鐨勪笅鏍?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8009,37): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,36): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,37): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,5): error C2369: 鈥渘vngxOptions鈥? 閲嶅畾涔夛紱涓嶅悓鐨勪笅鏍?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8010,37): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,5): error C3927: "->": 闈炲嚱鏁板０鏄庣鍚庝笉鍏佽灏鹃殢杩斿洖绫诲瀷 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,37): error C3484: 璇硶閿欒: 杩斿洖绫诲瀷鍓嶅簲涓衡€?>鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,38): error C3613: 鈥?>鈥濆悗缂哄皯杩斿洖绫诲瀷(鍋囧畾涓衡€渋nt鈥? [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,5): error C4430: 缂哄皯绫诲瀷璇存槑绗?- 鍋囧畾涓?int銆傛敞鎰? C++ 涓嶆敮鎸侀粯璁?int [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,5): error C2369: 鈥渘vngxOptions鈥? 閲嶅畾涔夛紱涓嶅悓鐨勪笅鏍?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8015,38): error C2146: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄦ爣璇嗙鈥渟et_disabled鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8019,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8025,16): error C2065: 鈥渃onfig鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8026,25): error C2065: 鈥渟tate鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8023,31): error C3481: 鈥渃onfig鈥? 鏈壘鍒?lambda 鎹曡幏鍙橀噺 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8023,40): error C3481: 鈥渟tate鈥? 鏈壘鍒?lambda 鎹曡幏鍙橀噺 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8031,24): error C2065: 鈥渃onfig鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8034,45): error C2065: 鈥渇gNvngxCustomIndex鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8035,67): error C2065: 鈥渃ustomFgs鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8035,98): error C2065: 鈥渃ustomFgs鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8043,36): error C2065: 鈥渇gNvngxCustomIndex鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8045,13): error C2065: 鈥渟tate鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8045,35): error C2065: 鈥渃ustomFgs鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8045,67): error C2065: 鈥渇gNvngxCustomIndex鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8046,13): error C2065: 鈥渃onfig鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8050,13): error C2065: 鈥渟tate鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8051,13): error C2065: 鈥渃onfig鈥? 鏈０鏄庣殑鏍囪瘑绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8033,13): error C3536: 鈥渃urrent鈥? 鍒濆鍖栦箣鍓嶆棤娉曚娇鐢?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8033,44): error C2440: 鈥滅被鍨嬪己鍒惰浆鎹⑩€? 鏃犳硶浠庘€淔GNvngxReplacement鈥濊浆鎹负鈥渦nsigned int鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8038,9): error C3861: 鈥淧opulateCombo鈥? 鎵句笉鍒版爣璇嗙 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8045,85): error C7733: 鍐呯疆涓嬫爣杩愮畻绗﹂渶瑕佸崟涓〃杈惧紡 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8055,5): error C2059: 璇硶閿欒:鈥渋f鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8056,5): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8056,5): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8774,1): error C2059: 璇硶閿欒:鈥渳鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8774,1): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渳鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8780,1): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渰鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(8780,1): error C2447: 鈥渰鈥? 缂哄皯鍑芥暟鏍囬(鏄惁鏄€佸紡鐨勫舰寮忚〃?) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,10): error C3688: 鏂囨湰鍚庣紑鈥渉ttps鈥濇棤鏁堬紱鏈壘鍒版枃鏂囨湰杩愮畻绗︽垨鏂囨湰杩愮畻绗︽ā鏉库€渙perator """"https鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,25): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€?鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,5): error C2064: 椤逛笉浼氳绠椾负鎺ュ彈 1 涓弬鏁扮殑鍑芥暟 [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,25): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€?鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15315,25): error C2059: 璇硶閿欒:鈥?鈥?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15319,96): error C2001: 甯搁噺涓湁鎹㈣绗?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15320,1): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渳鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+  C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\menu\menu_common.cpp(15320,1): error C2143: 璇硶閿欒: 缂哄皯鈥?鈥?鍦ㄢ€渳鈥濈殑鍓嶉潰) [C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\OptiScaler.vcxproj]
+
+
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler.sln鈥?榛樿鐩爣) (1) ->
+鈥淐:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\person\worker\person_worker.vcxproj鈥?榛樿鐩爣) (4) ->
+(PrepareForBuild 鐩爣) -> 
+  C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(463,5): error MSB8020: 鏃犳硶鎵惧埌 v145 鐨勭敓鎴愬伐鍏?骞冲彴宸ュ叿闆?=鈥渧145鈥?銆傝嫢瑕佷娇鐢?v145 鐢熸垚宸ュ叿杩涜鐢熸垚锛岃瀹夎 v145 鐢熸垚宸ュ叿銆傛垨鑰咃紝鍙互鍗囩骇鍒板綋鍓?Visual Studio 宸ュ叿锛屾柟寮忔槸閫氳繃閫夋嫨鈥滈」鐩€濊彍鍗曟垨鍙抽敭鍗曞嚮璇ヨВ鍐虫柟妗堬紝鐒跺悗閫夋嫨鈥滈噸瀹氳В鍐虫柟妗堢洰鏍団€濄€?[C:\OpenNR-OptiScaler-1.0.0-opennr\OptiScaler\dlssnr\person\worker\person_worker.vcxproj]
+
+    153 涓鍛?
+    90 涓敊璇?
+
+宸茬敤鏃堕棿 00:00:38.50

@@ -1,4 +1,5 @@
 #include "nr_runtime.hpp"
+#include "nr_gpu_completion.hpp"
 #include "nr_native_plan.hpp"
 #include "nr_runtime_dispatch.hpp"
 #define NR_NO_MAIN 1
@@ -649,7 +650,15 @@ struct Runtime::Impl {
     // not block on the GPU, and OptiScaler has already parked the feature for 32
     // evaluates before it gets here (DlssNr_Dx12.cpp ParkNrFeature).
     static constexpr uint64_t kRetireAfter = 64;
-    std::vector<std::pair<nrvk::Context::Image, uint64_t>> retiring;
+    struct Retiring {
+        nrvk::Context::Image first;
+        uint64_t second;
+        nr::gpu::Uses uses;
+        Retiring(nrvk::Context::Image image, uint64_t at, const nr::gpu::Uses& tracked)
+            : first(image), second(at), uses(tracked) {}
+    };
+    nr::gpu::Uses gpu_uses;
+    std::vector<Retiring> retiring;
     uint64_t recordings{};
     // A runtime built inside a recording (RuntimeConfig::deferred): its images' first layout transitions as the first
     // recording made them, kept to make again when a recording is dropped (drop_history).
@@ -3746,6 +3755,10 @@ bool Runtime::carry_history(VkCommandBuffer cmd, const Runtime& from, uint64_t f
     // What the feature's next frame would have read there: the bound history, or its own image.
     const nrvk::Context::Image& src = from.impl_->bound_feature == feature ? ft.hist(ft.hcur) : fit->second.history;
     if (!src.handle) return false;
+    // Both runtimes' history images are read/written by this command buffer.
+    // The host must establish nr::gpu::Scope around the complete recording.
+    impl_->gpu_uses.touch();
+    if (from.impl_.get() != impl_.get()) from.impl_->gpu_uses.touch();
     auto& s = impl_->session;
     auto it = impl_->features.find(feature);
     if (it == impl_->features.end()) {
@@ -3837,6 +3850,10 @@ bool make_int4_weights(const std::filesystem::path& pack, const std::filesystem:
 }
 #endif
 
+bool Runtime::recordings_done() const { return impl_->gpu_uses.ready(); }
+
+void Runtime::touch_submission() { impl_->gpu_uses.touch(); }
+
 void Runtime::set_style_grade(bool on) { impl_->style_grade_on = on; }
 void Runtime::set_style_grade_acceleration(bool on) { impl_->style_grade_accel_on = on; }
 bool Runtime::style_grade_active() const { return impl_->style_grade && impl_->style_grade_on; }
@@ -3858,7 +3875,7 @@ void Runtime::release_feature(uint64_t feature) {
     if (it == impl_->features.end()) return;
     if (it->second.history.handle)
         impl_->retiring.emplace_back(it->second.history,
-                                     impl_->recordings + Impl::kRetireAfter);
+                                     impl_->recordings + Impl::kRetireAfter, impl_->gpu_uses);
     impl_->features.erase(it);
     // The bound history keeps whatever this feature left in it; the next
     // feature to record copies its own state over the top, and a feature that
@@ -3960,6 +3977,9 @@ ControlMaskResult Runtime::record_all(VkCommandBuffer cmd, const ColourFrame& fr
                              const ControlMaskFrame* mask, const TemporalFrame* temporal,
                              bool* history_consumed, const EngineFrame* engine) {
     if (stale()) throw std::logic_error("a runtime whose images another one has taken over (Runtime::stale)");
+    // Associate every image/resource used by this recording with the host's
+    // active GPU ticket. This is inert until the host installs nr::gpu::Scope.
+    impl_->gpu_uses.touch();
     validate(c);
     if (!cmd || !frame.image || frame.format != impl_->colour_format ||
         frame.width != impl_->width || frame.height != impl_->height ||
@@ -4831,7 +4851,7 @@ ControlMaskResult Runtime::record_all(VkCommandBuffer cmd, const ColourFrame& fr
     // submission holding their last use cannot still be executing.
     ++impl_->recordings;
     for (size_t i = impl_->retiring.size(); i-- > 0;) {
-        if (impl_->recordings < impl_->retiring[i].second) continue;
+        if (impl_->recordings < impl_->retiring[i].second || !impl_->retiring[i].uses.ready()) continue;
         s.ctx.destroy(impl_->retiring[i].first);
         impl_->retiring.erase(impl_->retiring.begin() + long(i));
     }

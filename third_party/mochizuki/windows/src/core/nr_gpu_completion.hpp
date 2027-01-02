@@ -33,7 +33,26 @@ struct Recording {
         return submissions.load() - touched_at >= kFallbackSubmissions &&
                std::chrono::steady_clock::now() - touched >= kFallbackTime;
     }
-    std::vector<std::function<bool()>> waits;
+    // Completion proof used by the 0.1.2 migration. "removed" is distinct
+    // from "done": a removed device never proves that submitted work finished.
+    struct Completion {
+        bool done = false;
+        bool removed = false;
+        Completion(bool finished, bool lost = false) : done(finished), removed(lost) {}
+    };
+    using Wait = std::function<Completion()>;
+    std::vector<Wait> waits;
+    bool device_lost = false;
+
+    // Must be called while mutex is held. A removed-device receipt is retired,
+    // but device_lost remains sticky and readiness stays false.
+    void poll() {
+        waits.erase(std::remove_if(waits.begin(), waits.end(), [this](auto& f) {
+            const Completion result = f();
+            device_lost = device_lost || result.removed;
+            return result.done || result.removed;
+        }), waits.end());
+    }
     std::vector<std::shared_ptr<Recording>> children;
     std::vector<std::weak_ptr<Recording>> parents;
     bool ready() {
@@ -41,7 +60,8 @@ struct Recording {
         bool due = false;
         {
             std::lock_guard<std::mutex> guard(mutex);
-            waits.erase(std::remove_if(waits.begin(), waits.end(), [](auto& f) { return f(); }), waits.end());
+            poll();
+            if (device_lost) return false;
             due = fallback_due();
             if (!sealed || unknown_submit || !waits.empty()) return due;
             for (const auto& p : parents) if (auto owner = p.lock()) kept.push_back(std::move(owner));
@@ -54,8 +74,8 @@ struct Recording {
         std::vector<std::shared_ptr<Recording>> owners;
         {
             std::lock_guard<std::mutex> guard(mutex);
-            waits.erase(std::remove_if(waits.begin(), waits.end(), [](auto& f) { return f(); }), waits.end());
-            if (!sealed || unknown_submit || !waits.empty()) return false;
+            poll();
+            if (device_lost || !sealed || unknown_submit || !waits.empty()) return false;
             for (const auto& p:parents) if (auto owner=p.lock()) owners.push_back(std::move(owner));
         }
         return std::all_of(owners.begin(),owners.end(),[](const auto& p){return p->capture_ready();});
@@ -67,8 +87,8 @@ struct Recording {
     // covered (as quiet_ready below).
     bool ran_ready() {
         std::lock_guard<std::mutex> guard(mutex);
-        waits.erase(std::remove_if(waits.begin(), waits.end(), [](auto& f) { return f(); }), waits.end());
-        return ever_submitted && !unknown_submit && waits.empty();
+        poll();
+        return ever_submitted && !device_lost && !unknown_submit && waits.empty();
     }
     void seal() { std::lock_guard<std::mutex> guard(mutex); sealed = true; }
     // Strict form for a consumer that must never take the fallback as proof (the D3D12 passthrough): finished means
@@ -81,8 +101,8 @@ struct Recording {
     }
     bool strict_ready() {
         std::lock_guard<std::mutex> guard(mutex);
-        waits.erase(std::remove_if(waits.begin(), waits.end(), [](auto& f) { return f(); }), waits.end());
-        return sealed && !unknown_submit && waits.empty();
+        poll();
+        return sealed && !device_lost && !unknown_submit && waits.empty();
     }
     // Not sealed, but nothing of it can still run on the GPU: every known execution has answered (or there was none),
     // no submission was unknown, and it has been quiet for the fallback window. A command list a game keeps in a pool
@@ -91,21 +111,36 @@ struct Recording {
     // re-execution of the same closed list, after the window, is not covered.
     bool quiet_ready() {
         std::lock_guard<std::mutex> guard(mutex);
-        waits.erase(std::remove_if(waits.begin(), waits.end(), [](auto& f) { return f(); }), waits.end());
-        return !unknown_submit && waits.empty() && fallback_due();
+        poll();
+        return !device_lost && !unknown_submit && waits.empty() && fallback_due();
     }
-    void submitted(std::function<bool()> wait) {
+    // New completion-aware entry point. Kept separate from submitted(bool)
+    // so existing calls such as submitted({}) remain unambiguous.
+    void submitted_completion(Wait wait) {
         std::vector<std::shared_ptr<Recording>> kept;
         {
             std::lock_guard<std::mutex> guard(mutex);
-            waits.erase(std::remove_if(waits.begin(), waits.end(), [](auto& f) { return f(); }), waits.end());
+            poll();
             kept = children;
             ever_submitted = true;
             if (wait) waits.push_back(wait); else unknown_submit = true;
             touched = std::chrono::steady_clock::now();
             touched_at = ++submissions;
         }
-        for (const auto& child : kept) child->submitted(wait);
+        for (const auto& child : kept) child->submitted_completion(wait);
+    }
+
+    // Compatibility adapter for the pre-0.1.2 bool receipt.
+    void submitted(std::function<bool()> wait) {
+        Wait adapted;
+        if (wait) adapted = [wait = std::move(wait)] { return Completion(wait(), false); };
+        submitted_completion(std::move(adapted));
+    }
+
+    bool removed() {
+        std::lock_guard<std::mutex> guard(mutex);
+        poll();
+        return device_lost && waits.empty();
     }
 };
 using Ticket = std::shared_ptr<Recording>;
